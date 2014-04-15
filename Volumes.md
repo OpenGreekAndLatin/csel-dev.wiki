@@ -38,71 +38,71 @@ List of volumes (taken from: http://www.csel.eu/?id=19).
 
 **Vol. 16/1:** Poetae Christiani Minores: PAULINUS PETRICORDIAE, Carmina - ed. M. Petschenig; ORIENTIUS, Carmina - ed. R. Ellis; PAULINUS PELLAEUS, Eucharisticos - ed. W. Brandes; CLAUDIUS MARIUS VICTOR, Alethia - ed. C. Schenkl; PROBA, Cento - ed. C. Schenkl; ANONYMUS, Sancti Paulini epigramma, Versus ad gratiam domini, De verbi incarnatione, De ecclesia - ed. C. Schenkl; 1888
 
-Vol. 17: Iohannes CASSIANUS, De institutis coenobiorum et de octo principalium vitiorum remediis, De incarnatione Domini contra Nestorium - ed. M. Petschenig 1888; editio altera supplementis aucta - cur. G. Kreuz 2004
+**Vol. 17:** Iohannes CASSIANUS, De institutis coenobiorum et de octo principalium vitiorum remediis, De incarnatione Domini contra Nestorium - ed. M. Petschenig 1888; editio altera supplementis aucta - cur. G. Kreuz 2004
 
-Vol. 18: OROSIUS, Commonitorium de errore Priscillianistarum et Origenistarum - ed. G. Schepss 1889
-Vol. 18: PRISCILLIANUS, Tractatus, Canones - ed. G. Schepss 1889
+**Vol. 18:** OROSIUS, Commonitorium de errore Priscillianistarum et Origenistarum - ed. G. Schepss 1889
+**Vol. 18:** PRISCILLIANUS, Tractatus, Canones - ed. G. Schepss 1889
 
-Vol. 19: LACTANTIUS, Divinae institutiones, Epitome divinarum institutionum - ed. S. Brandt 1890
+**Vol. 19:** LACTANTIUS, Divinae institutiones, Epitome divinarum institutionum - ed. S. Brandt 1890
 
-Vol. 20: TERTULLIANUS, De spectaculis, De idololatria, Ad nationes, De testimonio animae, Scorpiace, De oratione, De baptismo, De ieiunio, De anima, De pudicitia - ed. A. Reifferscheid, G. Wissowa 1890
+**Vol. 20:** TERTULLIANUS, De spectaculis, De idololatria, Ad nationes, De testimonio animae, Scorpiace, De oratione, De baptismo, De ieiunio, De anima, De pudicitia - ed. A. Reifferscheid, G. Wissowa 1890
 
-Vol. 21: FAUSTUS REIENSIS, Opera - ed. A. Engelbrecht 1891
+**Vol. 21:** FAUSTUS REIENSIS, Opera - ed. A. Engelbrecht 1891
 
-Vol. 22: HILARIUS PICTAVIENSIS, Tractatus super psalmos - ed. A. Zingerle 1891
+**Vol. 22:** HILARIUS PICTAVIENSIS, Tractatus super psalmos - ed. A. Zingerle 1891
 
-Vol. 23: ANONYMUS, (Cypriani) Carmen ad quendam senatorem - ed. R. Peiper 1881
-Vol. 23: CYPRIANUS GALLUS, Heptateuchos, Fragmenta, De Sodoma, De Iona propheta; PSEUDO-HILARIUS, In Genesin ad Leonem papam, De martyrio Maccabaeorum, De evangelio - ed. R. Peiper 1891
+**Vol. 23:** ANONYMUS, (Cypriani) Carmen ad quendam senatorem - ed. R. Peiper 1881
+**Vol. 23:** CYPRIANUS GALLUS, Heptateuchos, Fragmenta, De Sodoma, De Iona propheta; PSEUDO-HILARIUS, In Genesin ad Leonem papam, De martyrio Maccabaeorum, De evangelio - ed. R. Peiper 1891
 
-Vol. 24: IUVENCUS, Evangeliorum libri - ed. J. Huemer 1891
+**Vol. 24:** IUVENCUS, Evangeliorum libri - ed. J. Huemer 1891
 
-Vol. 25: AUGUSTINUS, De utilitate credendi, De duabus animabus, Contra Fortunatum Manichaeum, Contra Adimantum, Contra epistulam fundamenti, Contra Faustum Manichaeum, Contra Felicem Manichaeum, De natura boni, Epistula Secundini, Contra Secundinum Manichaeum - ed. J. Zycha 1891/92
+**Vol. 25:** AUGUSTINUS, De utilitate credendi, De duabus animabus, Contra Fortunatum Manichaeum, Contra Adimantum, Contra epistulam fundamenti, Contra Faustum Manichaeum, Contra Felicem Manichaeum, De natura boni, Epistula Secundini, Contra Secundinum Manichaeum - ed. J. Zycha 1891/92
 
-Vol. 26: OPTATUS MILEVITANUS, Contra Parmenianum Donatistam, Appendix decem monumentorum veterum - ed. C. Ziwsa 1893
+**Vol. 26:** OPTATUS MILEVITANUS, Contra Parmenianum Donatistam, Appendix decem monumentorum veterum - ed. C. Ziwsa 1893
 
-Vol. 27/1: LACTANTIUS, De opificio dei, De ira dei, Carmina, Fragmenta - ed. S. Brandt 1893
+**Vol. 27/1:** LACTANTIUS, De opificio dei, De ira dei, Carmina, Fragmenta - ed. S. Brandt 1893
 
-Vol. 27/2: LACTANTIUS, De mortibus persecutorum - ed. S. Brandt, G. Laubmann 1897
+**Vol. 27/2:** LACTANTIUS, De mortibus persecutorum - ed. S. Brandt, G. Laubmann 1897
 
-Vol. 28/1: AUGUSTINUS, De Genesi ad litteram liber imperfectus, De Genesi ad litteram, Locutiones in Heptateuchum - ed. J. Zycha 1894
+**Vol. 28/1:** AUGUSTINUS, De Genesi ad litteram liber imperfectus, De Genesi ad litteram, Locutiones in Heptateuchum - ed. J. Zycha 1894
 
-Vol. 28/2: AUGUSTINUS, Quaestiones in Heptateuchum, Adnotationes in Iob - ed. J. Zycha 1895
+**Vol. 28/2:** AUGUSTINUS, Quaestiones in Heptateuchum, Adnotationes in Iob - ed. J. Zycha 1895
 
-Vol. 29: PAULINUS NOLANUS, Epistulae - ed. W. Hartel 1894; editio altera supplementis aucta - cur. M. Kamptner 1999
+**Vol. 29:** PAULINUS NOLANUS, Epistulae - ed. W. Hartel 1894; editio altera supplementis aucta - cur. M. Kamptner 1999
 
-Vol. 30: PAULINUS NOLANUS, Carmina; PAULINUS PELLAEUS, Oratio - ed. W. Hartel 1894; editio altera supplementis aucta - cur. M. Kamptner 1999
+**Vol. 30:** PAULINUS NOLANUS, Carmina; PAULINUS PELLAEUS, Oratio - ed. W. Hartel 1894; editio altera supplementis aucta - cur. M. Kamptner 1999
 
-Vol. 31: EUCHERIUS, Opera - ed. C. Wotke 1894
+**Vol. 31:** EUCHERIUS, Opera - ed. C. Wotke 1894
 
-Vol. 32/1: AMBROSIUS, Hexameron, De paradiso, De Cain, De Noe, De Abraham, De Isaac, De bono mortis - ed. C. Schenkl 1896
+**Vol. 32/1:** AMBROSIUS, Hexameron, De paradiso, De Cain, De Noe, De Abraham, De Isaac, De bono mortis - ed. C. Schenkl 1896
 
-Vol. 32/2: AMBROSIUS, De Iacob, De Ioseph, De patriarchis, De fuga saeculi, De interpellatione Iob et David, De apologia prophetae David, De Helia, De Nabuthae, De Tobia - ed. C. Schenkl 1897
+**Vol. 32/2:** AMBROSIUS, De Iacob, De Ioseph, De patriarchis, De fuga saeculi, De interpellatione Iob et David, De apologia prophetae David, De Helia, De Nabuthae, De Tobia - ed. C. Schenkl 1897
 
-Vol. 32/4: AMBROSIUS, Expositio evangelii secundum Lucam - ed. C. Schenkl 1902
+**Vol. 32/4:** AMBROSIUS, Expositio evangelii secundum Lucam - ed. C. Schenkl 1902
 
-Vol. 33: AUGUSTINUS, Confessiones - ed. P. Knöll 1896
+**Vol. 33:** AUGUSTINUS, Confessiones - ed. P. Knöll 1896
 
-Vol. 34/1: AUGUSTINUS, Epistulae 1-30 - ed. A. Goldbacher 1895
+**Vol. 34/1:** AUGUSTINUS, Epistulae 1-30 - ed. A. Goldbacher 1895
 
-Vol. 34/2: AUGUSTINUS, Epistulae 31-123 - ed. A. Goldbacher 1898
+**Vol. 34/2:** AUGUSTINUS, Epistulae 31-123 - ed. A. Goldbacher 1898
 
-Vol. 35/1-2: COLLECTIO AVELLANA, ed. O. Günther 1895, 1898
+**Vol. 35/1-2:** COLLECTIO AVELLANA, ed. O. Günther 1895, 1898
 
-Vol. 36: AUGUSTINUS, Retractationes - ed. P. Knöll 1902
+**Vol. 36:** AUGUSTINUS, Retractationes - ed. P. Knöll 1902
 
-Vol. 37: CASSIODORUS, Contra Apionem - ed. C. Boysen 1898
+**Vol. 37:** CASSIODORUS, Contra Apionem - ed. C. Boysen 1898
 
-Vol. 38: FILASTRIUS, Diversarum hereseon liber - ed. F. Marx 1898
+**Vol. 38:** FILASTRIUS, Diversarum hereseon liber - ed. F. Marx 1898
 
-Vol. 39: ITINERARIA HIEROSOLYMITANA - ed. P. Geyer 1898
+**Vol. 39:** ITINERARIA HIEROSOLYMITANA - ed. P. Geyer 1898
 
-Vol. 40/1-2: AUGUSTINUS, De civitate Dei - ed. E. Hoffmann 1899/1900
+**Vol. 40/1-2:** AUGUSTINUS, De civitate Dei - ed. E. Hoffmann 1899/1900
 
-Vol. 41: AUGUSTINUS, De fide et symbolo, De fide et operibus, De agone christiano, De continentia, De bono coniugali, De virginitate, De bono viduitatis, De adulterinis coniugiis, De mendacio, Contra mendacium, De opere monachorum, De divinatione daemonum, De cura pro mortuis gerenda, De patientia - ed. J. Zycha 1900
+**Vol. 41:** AUGUSTINUS, De fide et symbolo, De fide et operibus, De agone christiano, De continentia, De bono coniugali, De virginitate, De bono viduitatis, De adulterinis coniugiis, De mendacio, Contra mendacium, De opere monachorum, De divinatione daemonum, De cura pro mortuis gerenda, De patientia - ed. J. Zycha 1900
 
-Vol. 42: AUGUSTINUS, De perfectione iustitiae hominis, De gestis Pelagii, De gratia Christi, De nuptiis et concupiscentia - ed. C. F. Vrba, J. Zycha 1902
+**Vol. 42:** AUGUSTINUS, De perfectione iustitiae hominis, De gestis Pelagii, De gratia Christi, De nuptiis et concupiscentia - ed. C. F. Vrba, J. Zycha 1902
 
-Vol. 43: AUGUSTINUS, De consensu evangelistarum - ed. F. Weihrich 1904
+**Vol. 43:** AUGUSTINUS, De consensu evangelistarum - ed. F. Weihrich 1904
 
 Vol. 44: AUGUSTINUS, Epistulae 124-184 - ed. A. Goldbacher 1904
 
