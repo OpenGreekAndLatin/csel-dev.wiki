@@ -104,209 +104,135 @@ List of volumes (taken from: http://www.csel.eu/?id=19).
 
 **Vol. 43:** AUGUSTINUS, De consensu evangelistarum - ed. F. Weihrich 1904
 
-Vol. 44: AUGUSTINUS, Epistulae 124-184 - ed. A. Goldbacher 1904
+**Vol. 44:** AUGUSTINUS, Epistulae 124-184 - ed. A. Goldbacher 1904
 
-Vol. 45: EVAGRIUS, Altercatio legis inter Simonem Iudaeum et Theophilum Christianum - ed. E. Bratke 1904
+**Vol. 45:** EVAGRIUS, Altercatio legis inter Simonem Iudaeum et Theophilum Christianum - ed. E. Bratke 1904
 
-Vol. 46: RUFINUS, Interpretatio orationum Gregorii Nazianzeni - ed. A. Engelbrecht 1910
+**Vol. 46:** RUFINUS, Interpretatio orationum Gregorii Nazianzeni - ed. A. Engelbrecht 1910
 
-Vol. 47: TERTULLIANUS, De patientia, De carnis resurrectione, Adversus Hermogenem, Adversus Valentinianos, Adversus omnes haereses, Adversus Praxean, Adversus Marcionem - ed. E. Kroymann 1906
+**Vol. 47:** TERTULLIANUS, De patientia, De carnis resurrectione, Adversus Hermogenem, Adversus Valentinianos, Adversus omnes haereses, Adversus Praxean, Adversus Marcionem - ed. E. Kroymann 1906
 
-Vol. 48: BOETHIUS, In Prophyrii isagogen commenta - ed. S. Brandt 1906
+**Vol. 48:** BOETHIUS, In Prophyrii isagogen commenta - ed. S. Brandt 1906
 
-Vol. 49: VICTORINUS PETAVIONENSIS, Opera - ed. J. Haussleiter 1916
+**Vol. 49:** VICTORINUS PETAVIONENSIS, Opera - ed. J. Haussleiter 1916
 
-Vol. 50: PSEUDO-AUGUSTINUS, Quaestiones veteris et novi testamenti - ed. A. Souter 1908
+**Vol. 50:** PSEUDO-AUGUSTINUS, Quaestiones veteris et novi testamenti - ed. A. Souter 1908
 
-Vol. 51: AUGUSTINUS, Psalmus contra partem Donati, Contra epistulam Parmeniani, De baptismo - ed. M. Petschenig 1908
+**Vol. 51:** AUGUSTINUS, Psalmus contra partem Donati, Contra epistulam Parmeniani, De baptismo - ed. M. Petschenig 1908
 
-Vol. 52: AUGUSTINUS, Contra litteras Petiliani, Epistula ad catholicos de secta Donatistarum, Contra Cresconium grammaticum et Donatistam - ed. M. Petschenig 1909
+**Vol. 52:** AUGUSTINUS, Contra litteras Petiliani, Epistula ad catholicos de secta Donatistarum, Contra Cresconium grammaticum et Donatistam - ed. M. Petschenig 1909
 
-Vol. 53: AUGUSTINUS, De unico baptismo, Breviculus collationis cum Donatistis, Contra partem Donati post gesta, Sermo ad Caesariensis ecclesiae plebem, Gesta cum Emerito Donatistarum episcopo, Contra Gaudentium Donatistarum episcopum - ed. M. Petschenig 1910
+**Vol. 53:** AUGUSTINUS, De unico baptismo, Breviculus collationis cum Donatistis, Contra partem Donati post gesta, Sermo ad Caesariensis ecclesiae plebem, Gesta cum Emerito Donatistarum episcopo, Contra Gaudentium Donatistarum episcopum - ed. M. Petschenig 1910
 
-Vol. 54: HIERONYMUS, Epistulae 1-70 - ed. I. Hilberg 1910/1918; editio altera supplementis aucta 1996
+**Vol. 54:** HIERONYMUS, Epistulae 1-70 - ed. I. Hilberg 1910/1918; editio altera supplementis aucta 1996
 
-Vol. 55: HIERONYMUS, Epistulae 71-120 - ed. I. Hilberg 1910/1918; editio altera supplementis aucta 1996
+**Vol. 55:** HIERONYMUS, Epistulae 71-120 - ed. I. Hilberg 1910/1918; editio altera supplementis aucta 1996
 
-Vol. 56/1: HIERONYMUS, Epistulae 121-154 - ed. I. Hilberg 1910/1918; editio altera supplementis aucta 1996
+**Vol. 56/1:** HIERONYMUS, Epistulae 121-154 - ed. I. Hilberg 1910/1918; editio altera supplementis aucta 1996
 
-Vol. 56/2: HIERONYMUS, Epistularum Indices - comp. M. Kamptner 1996
+**Vol. 56/2:** HIERONYMUS, Epistularum Indices - comp. M. Kamptner 1996
 
-Vol. 57: AUGUSTINUS, Epistulae 185-270 - ed. A. Goldbacher 1911
+**Vol. 57:** AUGUSTINUS, Epistulae 185-270 - ed. A. Goldbacher 1911
 
-Vol. 58: AUGUSTINUS, Epistulae: Praefatio et indices - ed. A. Goldbacher 1923
+**Vol. 58:** AUGUSTINUS, Epistulae: Praefatio et indices - ed. A. Goldbacher 1923
 
-Vol. 59: HIERONYMUS, In Hieremiam prophetam - ed. S. Reiter 1913
+**Vol. 59:** HIERONYMUS, In Hieremiam prophetam - ed. S. Reiter 1913
 
-Vol. 60: AUGUSTINUS, De peccatorum meritis et remissione et de baptismo parvulorum, De spiritu et littera, De natura et gratia, De natura et origine animae, Contra duas epistulas Pelagianorum - ed. C. F. Vrba, J. Zycha 1913
+**Vol. 60:** AUGUSTINUS, De peccatorum meritis et remissione et de baptismo parvulorum, De spiritu et littera, De natura et gratia, De natura et origine animae, Contra duas epistulas Pelagianorum - ed. C. F. Vrba, J. Zycha 1913
 
-Vol. 61: PRUDENTIUS, Carmina - ed. J. Bergman 1926
+**Vol. 61:** PRUDENTIUS, Carmina - ed. J. Bergman 1926
 
-Vol. 62: AMBROSIUS, Expositio de psalmo CXVIII - ed. M. Petschenig 1913, editio altera supplementis aucta - cur. M. Zelzer 1999
+**Vol. 62:** AMBROSIUS, Expositio de psalmo CXVIII - ed. M. Petschenig 1913, editio altera supplementis aucta - cur. M. Zelzer 1999
 
-Vol. 63: AUGUSTINUS, Contra Academicos, De beata vita, De ordine - ed. P. Knöll 1922
+**Vol. 63:** AUGUSTINUS, Contra Academicos, De beata vita, De ordine - ed. P. Knöll 1922
 
-Vol. 64: AMBROSIUS, Explanatio super psalmos XII - ed. M. Petschenig 1919; editio altera supplementis aucta - cur. M. Zelzer 1999
+**Vol. 64:** AMBROSIUS, Explanatio super psalmos XII - ed. M. Petschenig 1919; editio altera supplementis aucta - cur. M. Zelzer 1999
 
-Vol. 65: HILARIUS PICTAVIENSIS, Tractatus mysteriorum, Fragmenta, Ad Constantium Imperatorem, Hymni; PSEUDO-HILARIUS, Epistula ad Abram filiam, Hymni - ed. A. Feder 1916
+**Vol. 65:** HILARIUS PICTAVIENSIS, Tractatus mysteriorum, Fragmenta, Ad Constantium Imperatorem, Hymni; PSEUDO-HILARIUS, Epistula ad Abram filiam, Hymni - ed. A. Feder 1916
 
-Vol. 66/1: HEGESIPPUS, Historiae - ed. V. Ussani 1932
+**Vol. 66/1:** HEGESIPPUS, Historiae - ed. V. Ussani 1932
 
-Vol. 66/2: HEGESIPPUS, Historiae: Praefatio et indices - comp. C. Mras 1960
+**Vol. 66/2:** HEGESIPPUS, Historiae: Praefatio et indices - comp. C. Mras 1960
 
-Vol. 67: BOETHIUS, De consolatione philosophiae - ed. W. Weinberger 1934
+**Vol. 67:** BOETHIUS, De consolatione philosophiae - ed. W. Weinberger 1934
 
 #### In-copyright (not in GitHub):
 
-Vol. 68
-GAUDENTIUS BRIXIENSIS, Tractatus - ed. A. Glück 1936
+**Vol. 68:** GAUDENTIUS BRIXIENSIS, Tractatus - ed. A. Glück 1936
 
-Vol. 69
-TERTULLIANUS, Apologeticum - ed. H. Hoppe 1939
+**Vol. 69:** TERTULLIANUS, Apologeticum - ed. H. Hoppe 1939
 
-Vol. 70
+**Vol. 70:** TERTULLIANUS, De praescriptione haereticorum, De cultu feminarum, Ad uxorem, De exhortatione castitatis, De corona, De carne Christi, Adversus Iudaeos - ed. E. Kroymann 1942
 
-TERTULLIANUS, De praescriptione haereticorum, De cultu feminarum, Ad uxorem, De exhortatione castitatis, De corona, De carne Christi, Adversus Iudaeos - ed. E. Kroymann 1942
+**Vol. 71:** CASSIODORUS, Historia tripartita - ed. W. Jacob, R. Hanslik 1952
 
-Vol. 71
+**Vol. 72:** ARATOR SUBDIACONUS, De actibus apostolorum (Historia apostolica) - ed. McKinlay 1951
 
-CASSIODORUS, Historia tripartita - ed. W. Jacob, R. Hanslik 1952
+**Vol. 73:** AMBROSIUS, Explanatio symboli, De sacramentis, De mysteriis, De paenitentia, De excessu fratris Satyri, De obitu Valentiniani, De obitu Theodosii - ed. O. Faller 1955
 
-Vol. 72
+**Vol. 74:** AUGUSTINUS, De libero arbitrio - ed. W. M. Green 1956
 
-ARATOR SUBDIACONUS, De actibus apostolorum (Historia apostolica) - ed. McKinlay 1951
+**Vol. 75:** BENEDICTUS NURSINUS, Regula - ed. R. Hanslik 1960 (editio altera et correcta 1977)
 
-Vol. 73
+**Vol. 76:** TERTULLIANUS, Ad martyras, Ad Scapulam, De fuga in persecutione, De monogamia, De virginibus velandis, De pallio - ed. V. Bulhart 1957
+**Vol. 76:** TERTULLIANUS, De paenitentia - ed. Ph. Borleffs 1957
 
-AMBROSIUS, Explanatio symboli, De sacramentis, De mysteriis, De paenitentia, De excessu fratris Satyri, De obitu Valentiniani, De obitu Theodosii - ed. O. Faller 1955
+**Vol. 77:** AUGUSTINUS, De magistro - ed. G. Weigel 1961
+**Vol. 77:** AUGUSTINUS, De vera religione - ed. W. M. Green 1961
 
-Vol. 74
+**Vol. 78:** AMBROSIUS, De fide ad Gratianum Augustum - ed. O. Faller 1962
 
-AUGUSTINUS, De libero arbitrio - ed. W. M. Green 1956
+**Vol. 79:** AMBROSIUS, De spiritu sancto, De incarnationis dominicae sacramento - ed. O. Faller 1964
 
-Vol. 75
+**Vol. 80:** AUGUSTINUS, De doctrina christiana - ed. W. M. Green 1963
 
-BENEDICTUS NURSINUS, Regula - ed. R. Hanslik 1960 (editio altera et correcta 1977)
+**Vol. 81/1-3:** AMBROSIASTER, Commentarius in epistulas Paulinas - ed. H. J. Vogels
 
-Vol. 76
+**Vol. 82/1-4:** AMBROSIUS, Epistulae et acta - ed. O. Faller, M. Zelzer 1968-1996
 
-TERTULLIANUS, Ad martyras, Ad Scapulam, De fuga in persecutione, De monogamia, De virginibus velandis, De pallio - ed. V. Bulhart 1957
+**Vol. 83/1:** MARIUS VICTORINUS, Ad Candidum Arrianum, Adversus Arium, De homoousio recipiendo, Hymni - ed. P. Henry, P. Hadot 1971
 
-Vol. 76
+**Vol. 83/2:** MARIUS VICTORINUS, In epistulam Pauli ad Ephesios, In epistulam Pauli ad Galatas, In epistulam Pauli ad Philippenses - ed. F. Gori 1986
 
-TERTULLIANUS, De paenitentia - ed. Ph. Borleffs 1957
+**Vol. 84:** AUGUSTINUS, Expositio quarumdam propositionum ex epistula ad Romanos, Epistulae ad Galatas expositio, Epistulae ad Romanos inchoata expositio - ed. J. Divjak 1971
 
-Vol. 77
+**Vol. 85/1-2:** AUGUSTINUS, Contra secundam Iuliani responsionem opus imperfectum, lib. 1-3; 4-6 - ed. M. Zelzer 1974; 2004
 
-AUGUSTINUS, De magistro - ed. G. Weigel 1961
+**Vol. 86:** RUFINUS, Basili regula - ed. K. Zelzer 1986
 
-Vol. 77
+**Vol. 87:** EUGIPPIUS, Regula - ed. F. Villegas, A. De Vogüé 1976
 
-AUGUSTINUS, De vera religione - ed. W. M. Green 1961
+**Vol. 88:** AUGUSTINUS, Epistulae nuper in lucem prolatae (Epistulae Divjak) - ed. J. Divjak 1981
 
-Vol. 78
+**Vol. 89:** AUGUSTINUS, Soliloquia, De inmortalitate animae, De quantitate animae - ed. W. Hörmann 1986
 
-AMBROSIUS, De fide ad Gratianum Augustum - ed. O. Faller 1962
+**Vol. 90:** AUGUSTINUS, De moribus ecclesiae catholicae et de moribus Manichaeorum - ed. J. B. Bauer 1992
 
-Vol. 79
+**Vol. 91:** AUGUSTINUS, De Genesi contra Manichaeos - ed. D. Weber 1998
 
-AMBROSIUS, De spiritu sancto, De incarnationis dominicae sacramento - ed. O. Faller 1964
+**Vol. 92:** AUGUSTINUS, Contra sermonem Arrianorum (praecedit Sermo Arrianorum) - ed. M. J. Suda, De correptione et gratia - ed. G. Folliet 2000
 
-Vol. 80
+**Vol. 93/1A:** AUGUSTINUS, Enarrationes in Psalmos 1-32 (expos.) - ed. C. Weidmann 2003
 
-AUGUSTINUS, De doctrina christiana - ed. W. M. Green 1963
+**Vol. 93/1B:** AUGUSTINUS, Enarrationes in Psalmos 18-32 (Sermones) - ed. C. Weidmann 2011
 
-Vol. 81/1-3
+**Vol. 94/1:** AUGUSTINUS, Enarrationes in Psalmos 51-60 (expos.) - ed. H. Müller 2004
 
-AMBROSIASTER, Commentarius in epistulas Paulinas - ed. H. J. Vogels
+**Vol. 95/1:** AUGUSTINUS, Enarrationes in Psalmos 101-109 - ed. F. Gori 2011
 
-Vol. 82/1-4
+**Vol. 95/3:** AUGUSTINUS, Enarrationes in Psalmos 119-133 - ed. F. Gori 2001
 
-AMBROSIUS, Epistulae et acta - ed. O. Faller, M. Zelzer 1968-1996
+**Vol. 95/4:** AUGUSTINUS, Enarrationes in Psalmos 134-140 - ed. F. Gori adiuvante F. Recanatini 2002
 
-Vol. 83/1
+**Vol. 95/5:** AUGUSTINUS, Enarrationes in Psalmos 141-150 - ed. F. Gori adiuvante I. Spaccia 2005
 
-MARIUS VICTORINUS, Ad Candidum Arrianum, Adversus Arium, De homoousio recipiendo, Hymni - ed. P. Henry, P. Hadot 1971
+**Vol. 96:** ANONYMUS, In Iob commentarius - ed. K. B. Steinhauser adiuvantibus H. Müller et D. Weber 2006
 
-Vol. 83/2
+**Vol. 97:** PROSPER AQUITANUS, De vocatione omnium gentium - ed. R. Teske et D. Weber 2009
 
-MARIUS VICTORINUS, In epistulam Pauli ad Ephesios, In epistulam Pauli ad Galatas, In epistulam Pauli ad Philippenses - ed. F. Gori 1986
+**Vol. 98:** ??
 
-Vol. 84
-
-AUGUSTINUS, Expositio quarumdam propositionum ex epistula ad Romanos, Epistulae ad Galatas expositio, Epistulae ad Romanos inchoata expositio - ed. J. Divjak 1971
-
-Vol. 85/1-2
-
-AUGUSTINUS, Contra secundam Iuliani responsionem opus imperfectum, lib. 1-3; 4-6 - ed. M. Zelzer 1974; 2004
-
-Vol. 86
-
-RUFINUS, Basili regula - ed. K. Zelzer 1986
-
-Vol. 87
-
-EUGIPPIUS, Regula - ed. F. Villegas, A. De Vogüé 1976
-
-Vol. 88
-
-AUGUSTINUS, Epistulae nuper in lucem prolatae (Epistulae Divjak) - ed. J. Divjak 1981
-
-Vol. 89
-
-AUGUSTINUS, Soliloquia, De inmortalitate animae, De quantitate animae - ed. W. Hörmann 1986
-
-Vol. 90
-
-AUGUSTINUS, De moribus ecclesiae catholicae et de moribus Manichaeorum - ed. J. B. Bauer 1992
-
-Vol. 91
-
-AUGUSTINUS, De Genesi contra Manichaeos - ed. D. Weber 1998
-
-Vol. 92
-
-AUGUSTINUS, Contra sermonem Arrianorum (praecedit Sermo Arrianorum) - ed. M. J. Suda, De correptione et gratia - ed. G. Folliet 2000
-
-Vol. 93/1A
-
-AUGUSTINUS, Enarrationes in Psalmos 1-32 (expos.) - ed. C. Weidmann 2003
-
-Vol. 93/1B
-
-AUGUSTINUS, Enarrationes in Psalmos 18-32 (Sermones) - ed. C. Weidmann 2011
-
-Vol. 94/1
-
-AUGUSTINUS, Enarrationes in Psalmos 51-60 (expos.) - ed. H. Müller 2004
-
-Vol. 95/1
-
-AUGUSTINUS, Enarrationes in Psalmos 101-109 - ed. F. Gori 2011
-
-Vol. 95/3
-
-AUGUSTINUS, Enarrationes in Psalmos 119-133 - ed. F. Gori 2001
-
-Vol. 95/4
-
-AUGUSTINUS, Enarrationes in Psalmos 134-140 - ed. F. Gori adiuvante F. Recanatini 2002
-
-Vol. 95/5
-
-AUGUSTINUS, Enarrationes in Psalmos 141-150 - ed. F. Gori adiuvante I. Spaccia 2005
-
-Vol. 96
-
-ANONYMUS, In Iob commentarius - ed. K. B. Steinhauser adiuvantibus H. Müller et D. Weber 2006
-
-Vol. 97
-
-PROSPER AQUITANUS, De vocatione omnium gentium - ed. R. Teske et D. Weber 2009
-
-Vol. 99
-
-PSEUDO-AUGUSTINUS, De oratione et elemosina, De sobrietate et castitate, De incarnatione et deitate Christi ad Ianuarium, Dialogus quaestionum - ed. L. Dorfbauer 2011
+**Vol. 99:** PSEUDO-AUGUSTINUS, De oratione et elemosina, De sobrietate et castitate, De incarnatione et deitate Christi ad Ianuarium, Dialogus quaestionum - ed. L. Dorfbauer 2011
 
  
 
