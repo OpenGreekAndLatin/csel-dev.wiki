@@ -8,4 +8,5 @@ Our contractual obligation to produce a large amount of data in a limited time-p
 
 Due to copyright restrictions, we can't publish all 99 volumes. The _Volumes_ page lists all CSEL volumes with details about their copyright status.
 
+Unless otherwise indicated, all contents of this repository are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. You must offer Open Greek and Latin any modifications you make. Open Greek and Latin provides credit for all accepted changes.
 
