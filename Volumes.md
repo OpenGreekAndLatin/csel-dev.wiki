@@ -1,5 +1,3 @@
-PAGE UNDER DEVELOPMENT.
-
 List of volumes (taken from: http://www.csel.eu/?id=19).
 
 #### Copyright-free (in GitHub):
