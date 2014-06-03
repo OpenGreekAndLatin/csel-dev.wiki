@@ -1,0 +1,1 @@
+Unless otherwise indicated, all contents of this repository are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. You must offer [Open Greek and Latin](http://www.dh.uni-leipzig.de/wo/projects/open-greek-and-latin-project/) any modifications you make. The _Open Greek and Latin_ project will provide credit for all accepted changes.
