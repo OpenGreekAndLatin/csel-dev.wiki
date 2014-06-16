@@ -6,7 +6,7 @@ These XML files were produced by data entry company Jouve, who OCR'd, corrected 
 
 Our contractual obligation to produce a large amount of data in a limited time-period on a budget, meant that a compromise had to be made. The current status of these files is the result of that compromise and, while adequate, more can and should be done to improve the XML.
 
-Due to copyright restrictions, we can't publish all 99 volumes. The _Volumes_ page lists all CSEL volumes with details about their copyright status.
+Due to copyright restrictions, we can't publish all 99 volumes. The [_Volumes_](https://github.com/OpenGreekAndLatin/csel-dev/wiki/Volumes) page lists all CSEL volumes with details about their copyright status.
 
 Unless otherwise indicated, all contents of this repository are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License. You must offer Open Greek and Latin any modifications you make. Open Greek and Latin provides credit for all accepted changes.
 
