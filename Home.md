@@ -2,7 +2,7 @@
 
 Here you'll find information regarding the production and current limitations of the XML versions of the _Corpus Scriptorum Ecclesiasticorum Latinorum_ (CSEL) contained in this repository, as well as suggestions for improvement. 
 
-These XML files were produced by data entry company Jouve. While familiar with TEI, Jouve had no prior experience with Greek and Latin data entry. Jouve OCR'd, corrected and encoded each volume of CSEL in accordance with the latest EpiDoc standards (see the _EpiDoc_ page of this wiki).  
+These XML files were produced by data entry company Jouve, who OCR'd, corrected and encoded each volume of CSEL in accordance with the latest EpiDoc standards (see the _EpiDoc_ page of this wiki).  
 
 Our contractual obligation to produce a large amount of data in a limited time-period on a budget, meant that a compromise had to be made. The current status of these files is the result of that compromise and, while adequate, more can and should be done to improve the XML.
 
