@@ -1,10 +1,9 @@
 **Welcome to csel-dev! **
 
-Here you'll find information regarding the production and current limitations of the XML versions of the _Corpus Scriptorum Ecclesiasticorum Latinorum_ (CSEL) contained in this repository, as well as suggestions for improvement. 
+This repository hosts digital versions of the public-domain volumes of the _Corpus Scriptorum Ecclesiasticorum Latinorum_ (CSEL). 
 
 These XML files were produced by data entry company [Jouve](http://www.jouve.com/en), who OCR'd, corrected and encoded each volume of CSEL in accordance with the latest EpiDoc standards.  
+While adequate, more can and should be done to improve the XML.
 
-Our contractual obligation to produce a large amount of data in a limited time-period on a budget, meant that a compromise had to be made. The current status of these files is the result of that compromise and, while adequate, more can and should be done to improve the XML.
-
-Due to copyright restrictions, we can't publish all 99 volumes. The [_Volumes_](https://github.com/OpenGreekAndLatin/csel-dev/wiki/Volumes) page lists all CSEL volumes with details about their copyright status.
+For more information about this repository's contents, please navigate to the [_Volumes_](https://github.com/OpenGreekAndLatin/csel-dev/wiki/Volumes) page of this wiki.
 
