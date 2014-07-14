@@ -138,8 +138,6 @@ List of volumes (taken from: http://www.csel.eu/?id=19).
 
 **Vol. 60:** AUGUSTINUS, De peccatorum meritis et remissione et de baptismo parvulorum, De spiritu et littera, De natura et gratia, De natura et origine animae, Contra duas epistulas Pelagianorum - ed. C. F. Vrba, J. Zycha 1913
 
-**Vol. 61:** PRUDENTIUS, Carmina - ed. J. Bergman 1926
-
 **Vol. 62:** AMBROSIUS, Expositio de psalmo CXVIII - ed. M. Petschenig 1913, editio altera supplementis aucta - cur. M. Zelzer 1999
 
 **Vol. 63:** AUGUSTINUS, Contra Academicos, De beata vita, De ordine - ed. P. Knöll 1922
@@ -155,6 +153,8 @@ List of volumes (taken from: http://www.csel.eu/?id=19).
 **Vol. 67:** BOETHIUS, De consolatione philosophiae - ed. W. Weinberger 1934
 
 #### In-copyright (not in GitHub):
+
+**Vol. 61:** PRUDENTIUS, Carmina - ed. J. Bergman 1926
 
 **Vol. 68:** GAUDENTIUS BRIXIENSIS, Tractatus - ed. A. Glück 1936
 
