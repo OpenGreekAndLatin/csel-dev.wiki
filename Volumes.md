@@ -146,15 +146,15 @@ List of volumes (taken from: http://www.csel.eu/?id=19).
 
 **Vol. 65:** HILARIUS PICTAVIENSIS, Tractatus mysteriorum, Fragmenta, Ad Constantium Imperatorem, Hymni; PSEUDO-HILARIUS, Epistula ad Abram filiam, Hymni - ed. A. Feder 1916
 
-**Vol. 66/1:** HEGESIPPUS, Historiae - ed. V. Ussani 1932
-
-**Vol. 66/2:** HEGESIPPUS, Historiae: Praefatio et indices - comp. C. Mras 1960
-
 **Vol. 67:** BOETHIUS, De consolatione philosophiae - ed. W. Weinberger 1934
 
 #### In-copyright (not in GitHub):
 
 **Vol. 61:** PRUDENTIUS, Carmina - ed. J. Bergman 1926
+
+**Vol. 66/1:** HEGESIPPUS, Historiae - ed. V. Ussani 1932
+
+**Vol. 66/2:** HEGESIPPUS, Historiae: Praefatio et indices - comp. C. Mras 1960
 
 **Vol. 68:** GAUDENTIUS BRIXIENSIS, Tractatus - ed. A. Glück 1936
 
